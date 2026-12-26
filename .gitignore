@@ -1,0 +1,13 @@
+node_modules/
+out/
+output/
+o1/
+o2/
+.env
+.env.*
+wallet.json
+*.tar.gz
+__pycache__/
+*.pyc
+build_tmp/
+.DS_Store
